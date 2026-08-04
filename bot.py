@@ -10,7 +10,7 @@ logging.basicConfig(
 )
 
 # Replace with your actual Telegram Bot Token
-BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN_HERE"
+BOT_TOKEN = "8796307768:AAGD9vNEbhjCmnw8p9ghDh2NSA_UtuT0L44"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("नमस्ते! मैं आपका टेलीग्राम बोट हूँ। बताइए मैं आपकी क्या मदद कर सकता हूँ?")
